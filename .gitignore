@@ -1,0 +1,17 @@
+# Python 缓存与临时产物
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 本地环境与个人词表（不要提交）
+.env
+.env.*
+.private-words*
+*.local
+
+# 系统与编辑器杂项
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+
